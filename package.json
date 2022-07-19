@@ -1,0 +1,19 @@
+{
+  "name": "ai-chatbot-widget",
+  "version": "1.0.0",
+  "description": "An embeddable vanilla JS AI Chatbot Widget with a Node.js/Express backend proxy.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "openai": "^4.11.0"
+  },
+  "keywords": ["chatbot", "widget", "ai", "openai", "embeddable"],
+  "author": "",
+  "license": "MIT"
+}
